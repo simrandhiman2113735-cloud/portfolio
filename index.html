@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Simran — Frontend Designer specializing in responsive, modern, and visually stunning web experiences. View my portfolio of creative projects.">
+  <meta name="keywords" content="Frontend Designer, Web Designer, Portfolio, Simran, HTML, CSS, JavaScript, React">
+  <meta name="author" content="Simran">
+  <title>Simran — Frontend Designer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-text">SIMRAN</div>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">S<span>imran.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient g1"></div>
+      <div class="hero-gradient g2"></div>
+      <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+      <div class="hero-noise"></div>
+      <!-- Decorative lines -->
+      <div class="hero-deco-line line-h"></div>
+      <div class="hero-deco-line line-v"></div>
+    </div>
+
+    <div class="hero-split">
+      <div class="hero-left">
+        <h1 class="hero-title"
+          style="font-family: var(--font-heading); font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 24px;">
+          Hi, I'm Simran<br>
+          <span style="color: var(--accent);">Frontend Designer</span>
+        </h1>
+        <p class="hero-desc" style="font-size: clamp(1rem, 2vw, 1.1rem); max-width: 600px;">
+          Turning creative ideas into pixel-perfect, stunning web experiences.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-arrow-right"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Let's Talk</a>
+        </div>
+
+        <div class="hero-typing" style="font-size: 1rem;">
+          <span class="typing-label">Currently focused on</span>
+          <span class="typing-value"><span id="typingText"></span><span class="typing-cursor">|</span></span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="orbit-container" id="orbitContainer">
+          <div class="orbit-center">
+            <span class="orbit-name">S</span>
+          </div>
+          <div class="orbit-ring orbit-ring-1" style="--total:7">
+            <div class="orbit-item" style="--i:0"><span>HTML</span></div>
+            <div class="orbit-item" style="--i:1"><span>CSS</span></div>
+            <div class="orbit-item" style="--i:2"><span>JS</span></div>
+            <div class="orbit-item" style="--i:3"><span>React</span></div>
+            <div class="orbit-item" style="--i:4"><span style="font-size: 0.45rem; letter-spacing: 0;">Photoshop</span>
+            </div>
+            <div class="orbit-item" style="--i:5"><span>Figma</span></div>
+            <div class="orbit-item" style="--i:6"><span>MySQL</span></div>
+          </div>
+          <div class="orbit-ring orbit-ring-2" style="--total:6">
+            <div class="orbit-item" style="--i:0"><span>ES6</span></div>
+            <div class="orbit-item" style="--i:1"><span>jQuery</span></div>
+            <div class="orbit-item" style="--i:2"><span>Boot</span></div>
+            <div class="orbit-item" style="--i:3"><span>C</span></div>
+            <div class="orbit-item" style="--i:4"><span>C++</span></div>
+            <div class="orbit-item" style="--i:5"><span
+                style="font-size: 0.45rem; letter-spacing: 0; text-align: center; line-height: 1.1;">Core<br>Java</span>
+            </div>
+          </div>
+          <div class="orbit-glow"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-header reveal">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Turning Ideas Into Digital Art</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <h4 style="font-family:var(--font-heading);font-size:1.2rem;margin-bottom:14px;color:var(--accent)">⚡ Tech
+            Arsenal</h4>
+          <p style="color:var(--muted);font-size:.88rem;margin-bottom:16px">The tools I use to bring ideas to life</p>
+          <div class="about-icon-grid">
+            <div class="about-icon" title="HTML5"><i class="fab fa-html5"></i></div>
+            <div class="about-icon" title="CSS3"><i class="fab fa-css3-alt"></i></div>
+            <div class="about-icon" title="JavaScript"><i class="fab fa-js-square"></i></div>
+            <div class="about-icon" title="React"><i class="fab fa-react"></i></div>
+            <div class="about-icon" title="Bootstrap"><i class="fab fa-bootstrap"></i></div>
+            <div class="about-icon" title="Git"><i class="fab fa-git-alt"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <h3>Passionate About <span>Crafting</span> Beautiful Web Experiences</h3>
+        <p>I'm a dedicated Frontend Designer with a keen eye for design and a passion for building responsive, modern,
+          and visually captivating websites. I thrive on creating seamless user experiences, clean interfaces, and
+          elegant web designs that leave a lasting impression.</p>
+        <p>I continuously explore emerging technologies and love transforming creative ideas into polished digital
+          experiences. Every pixel matters, and every interaction should feel intentional.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-number" data-count="4">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-count="10">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="skills-floating">
+      <span style="left:5%;animation-delay:0s">HTML</span>
+      <span style="left:20%;animation-delay:4s">CSS</span>
+      <span style="left:35%;animation-delay:8s">JavaScript</span>
+      <span style="left:50%;animation-delay:2s">React</span>
+      <span style="left:65%;animation-delay:6s">Bootstrap</span>
+      <span style="left:80%;animation-delay:10s">ES6</span>
+      <span style="left:92%;animation-delay:3s">jQuery</span>
+      <span style="left:12%;animation-delay:7s">Photoshop</span>
+      <span style="left:28%;animation-delay:1s">Figma</span>
+      <span style="left:42%;animation-delay:9s">MySQL</span>
+      <span style="left:58%;animation-delay:5s">C</span>
+      <span style="left:72%;animation-delay:11s">C++</span>
+      <span style="left:86%;animation-delay:14s">Core Java</span>
+    </div>
+    <div class="section-header reveal">
+      <span class="section-tag">My Skills</span>
+      <h2 class="section-title">Technologies I Work With</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <div class="skill-item reveal" data-percent="95">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">95%</div>
+        </div>
+        <span class="skill-name">HTML5</span>
+      </div>
+      <div class="skill-item reveal" data-percent="90">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">90%</div>
+        </div>
+        <span class="skill-name">CSS3</span>
+      </div>
+      <div class="skill-item reveal" data-percent="85">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">85%</div>
+        </div>
+        <span class="skill-name">JavaScript</span>
+      </div>
+      <div class="skill-item reveal" data-percent="80">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">80%</div>
+        </div>
+        <span class="skill-name">Bootstrap</span>
+      </div>
+      <div class="skill-item reveal" data-percent="75">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">75%</div>
+        </div>
+        <span class="skill-name">jQuery</span>
+      </div>
+      <div class="skill-item reveal" data-percent="85">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">85%</div>
+        </div>
+        <span class="skill-name">ES6</span>
+      </div>
+      <div class="skill-item reveal" data-percent="70">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">70%</div>
+        </div>
+        <span class="skill-name">React</span>
+      </div>
+      <div class="skill-item reveal" data-percent="80">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">80%</div>
+        </div>
+        <span class="skill-name">Photoshop</span>
+      </div>
+      <div class="skill-item reveal" data-percent="85">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">85%</div>
+        </div>
+        <span class="skill-name">Figma</span>
+      </div>
+      <div class="skill-item reveal" data-percent="75">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">75%</div>
+        </div>
+        <span class="skill-name">MySQL</span>
+      </div>
+      <div class="skill-item reveal" data-percent="85">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">85%</div>
+        </div>
+        <span class="skill-name">C</span>
+      </div>
+      <div class="skill-item reveal" data-percent="80">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">80%</div>
+        </div>
+        <span class="skill-name">C++</span>
+      </div>
+      <div class="skill-item reveal" data-percent="75">
+        <div class="skill-circle">
+          <svg viewBox="0 0 110 110">
+            <circle class="bg" cx="55" cy="55" r="52" />
+            <circle class="progress" cx="55" cy="55" r="52" />
+          </svg>
+          <div class="skill-percent">75%</div>
+        </div>
+        <span class="skill-name">Core Java</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CERTIFICATIONS -->
+  <section class="certifications" id="certifications">
+    <div class="section-header reveal">
+      <span class="section-tag">Certifications</span>
+      <h2 class="section-title">Professional Training</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fas fa-code"></i></div>
+        <h4>C Language</h4>
+        <p>Comprehensive training in C programming covering data structures, algorithms, and problem-solving techniques.
+        </p>
+        <span class="cert-badge">Hartron Skill Centre</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+        <h4>C++ Programming</h4>
+        <p>In-depth training in object-oriented programming, STL, and advanced C++ concepts through a professional
+          program.</p>
+        <span class="cert-badge">Hartron Skill Centre</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fab fa-java"></i></div>
+        <h4>Core Java</h4>
+        <p>Professional training in Java fundamentals, OOP principles, exception handling, and application development.
+        </p>
+        <span class="cert-badge">Hartron Skill Centre</span>
+      </div>
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:30px">
+      <i class="fas fa-award" style="color:var(--accent);margin-right:6px"></i>
+      Completed Professional 3-Month Training Programs · Certified by Hartron Skill Centre, Ambala
+    </p>
+  </section>
+
+  <!-- ADVANCED TRAINING -->
+  <section class="certifications" style="padding-top: 0;">
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fas fa-palette"></i></div>
+        <h4>Graphic Designing</h4>
+        <p>Professional training in graphic design, visual communication, branding, layout design, and creative design
+          tools through a professional program.</p>
+        <span class="cert-badge">MAAC, Chandigarh</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+        <h4>Frontend Designing</h4>
+        <p>Professional training in HTML, CSS, JavaScript, responsive web design, UI design, and modern frontend
+          development techniques.</p>
+        <span class="cert-badge">MAAC, Chandigarh</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fas fa-layer-group"></i></div>
+        <h4>APDMD</h4>
+        <p>Advanced Professional Diploma in Multimedia and Design covering web design, UI/UX, graphic design,
+          multimedia, and modern design tools.</p>
+        <span class="cert-badge">MAAC, Chandigarh</span>
+      </div>
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:30px">
+      ◉ Completed Professional 1.5-Year Training Program • Certified by MAAC, Chandigarh
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-header reveal">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="assets/img/project-realestate.png" alt="Real Estate Website" loading="lazy">
+          <div class="project-overlay">
+            <a href="https://simrandhiman2113735-cloud.github.io/realestate/" target="_blank"
+              class="btn-sm primary">Live Preview</a>
+            <a href="#" class="btn-sm outline">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h4>Real Estate Website</h4>
+          <p>A premium property listing website with modern design, smooth animations, and responsive layouts.</p>
+          <div class="tech-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="assets/img/project-bali.png" alt="Bali Visit Website" loading="lazy">
+          <div class="project-overlay">
+            <a href="https://simrandhiman2113735-cloud.github.io/visitingbali/" target="_blank"
+              class="btn-sm primary">Live Preview</a>
+            <a href="#" class="btn-sm outline">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h4>Visiting Bali</h4>
+          <p>An immersive travel landing page showcasing Bali's beauty with stunning visuals and fluid design.</p>
+          <div class="tech-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="assets/img/project-flowers.png" alt="Flower Store" loading="lazy">
+          <div class="project-overlay">
+            <a href="https://simrandhiman2113735-cloud.github.io/flowerstore/" target="_blank"
+              class="btn-sm primary">Live Preview</a>
+            <a href="#" class="btn-sm outline">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h4>Flower Store</h4>
+          <p>An elegant e-commerce flower shop with beautiful product cards and a refined aesthetic.</p>
+          <div class="tech-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="assets/img/project-coke.png" alt="Coca-Cola Landing Page" loading="lazy">
+          <div class="project-overlay">
+            <a href="https://simrandhiman2113735-cloud.github.io/coke/" target="_blank" class="btn-sm primary">Live
+              Preview</a>
+            <a href="#" class="btn-sm outline">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h4>Coca-Cola Landing Page</h4>
+          <p>A bold, dynamic product landing page featuring vibrant visuals and engaging scroll interactions.</p>
+          <div class="tech-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's Work Together</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h5>Email</h5>
+            <p>simrandhiman2113735@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <h5>Phone</h5>
+            <p>+91 8950593170</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h5>Location</h5>
+            <p>Ambala City, Haryana, India</p>
+          </div>
+        </div>
+        <div style="padding:0 20px">
+          <h5 style="font-family:var(--font-heading);font-size:.9rem;margin-bottom:12px">Follow Me</h5>
+          <div class="social-links">
+            <a href="https://github.com/simrandhiman2113735-cloud" target="_blank" title="GitHub"><i
+                class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/simran-dhiman-115351341" target="_blank" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://wwww.Instagram" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 <span class="accent">Simran</span>. Designed & Built with <i class="fas fa-heart"
+        style="color:var(--accent)"></i></p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      // TODO: Replace "YOUR_PUBLIC_KEY" with your actual EmailJS Public Key
+      emailjs.init("YOUR_PUBLIC_KEY");
+    })();
+  </script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
